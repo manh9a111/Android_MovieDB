@@ -57,10 +57,6 @@ Episode
 
 - Hơn nữa, với mục tiêu **"Native First"**, ứng dụng cố gắng giảm thiểu sự phụ thuộc vào các thư viện bên ngoài (Retrofit, ViewModel, LiveData,...) trừ một số thư viện đặc biệt (Glide, Exoplayer)
 
-## **5. Demo**
-| Feature | Preview |
-|----------|----------|
-| 🕹️ Watch Movie | [![Watch Movie]](https://drive.google.com/drive/folders/1gI9HWjq2If7PrpEJndytseBJlsp5OLQg?usp=sharing) |
-| ❤️ Room_Chat | [![Room_Chat]](https://drive.google.com/drive/folders/1gI9HWjq2If7PrpEJndytseBJlsp5OLQg?usp=sharing) |
+
 
 
